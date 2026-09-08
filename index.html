@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Массажный кабинет | Адам - Профессиональный массаж в Москве</title>
+    <meta name="description" content="Профессиональный ручной и аппаратный массаж в Москве (м. Беляево). LPG, антицеллюлитный, лимфодренажный, спортивный массаж. Сертифицированный мастер Адам, опыт более 10 лет.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="#home">MASSAGE<span>ROOM</span></a>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#about">Обо мне</a></li>
+                    <li><a href="#services">Услуги и цены</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-contact">
+                <a href="tel:+79099230122" class="phone-link">+7 (909) 923-01-22</a>
+                <a href="https://dikidi.net/1658470" target="_blank" class="btn btn-primary btn-sm">Запись онлайн</a>
+            </div>
+            <button class="mobile-toggle" aria-label="Открыть меню">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-close">
+            <i class="fas fa-times"></i>
+        </div>
+        <ul class="mobile-nav-list">
+            <li><a href="#about">Обо мне</a></li>
+            <li><a href="#services">Услуги и цены</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+        </ul>
+        <div class="mobile-contact">
+            <a href="tel:+79099230122" class="phone-link">+7 (909) 923-01-22</a>
+            <p>С 10:00 до 21:00</p>
+            <div class="social-links">
+                <a href="https://wa.me/79099230122" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://t.me/Massagist82" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+            </div>
+            <a href="https://dikidi.net/1658470" target="_blank" class="btn btn-primary mt-4">Запись онлайн</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="video-overlay"></div>
+        <video class="hero-video" autoplay loop muted playsinline>
+            <source src="019a7a3d-133d-77d2-b94d-84534bbb1214 (2).mp4" type="video/mp4">
+            Ваш браузер не поддерживает видео.
+        </video>
+        
+        <div class="container hero-content">
+            <h1 class="hero-title reveal">Массажный кабинет</h1>
+            <p class="hero-subtitle reveal delay-1">Совершенствование архитектуры вашего тела</p>
+            <div class="hero-actions reveal delay-2">
+                <a href="https://dikidi.net/1658470" target="_blank" class="btn btn-primary btn-lg">Записаться на сеанс</a>
+                <a href="#services" class="btn btn-outline btn-lg">Наши услуги</a>
+            </div>
+            <div class="hero-features reveal delay-3">
+                <div class="feature-item">
+                    <i class="fas fa-clock"></i>
+                    <span>Ежедневно<br>10:00 - 21:00</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>м. Беляево<br>ТЦ Беляево</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-down">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container about-container">
+            <div class="about-image-wrapper reveal-left">
+                <!-- Slider with all images -->
+                <div class="about-slider" id="about-slider" title="Нажмите, чтобы переключить фото">
+                    <img src="photo_5255727690751354026_y.jpg" alt="Массажист Адам" class="about-slide active">
+                    <img src="photo_5255727690751354027_y.jpg" alt="Массажист Адам - сеанс" class="about-slide">
+                    <img src="photo_5255727690751354016_y.jpg" alt="Аппаратный массаж" class="about-slide">
+                    <img src="photo_5255727690751354022_x.jpg" alt="Процедура криолиполиза" class="about-slide">
+                    <img src="photo_5255727690751354020_y.jpg" alt="Коррекция фигуры" class="about-slide">
+                    <img src="photo_5255727690751354017_y.jpg" alt="Результаты массажа" class="about-slide">
+                </div>
+                <div class="experience-badge">
+                    <span class="number">10+</span>
+                    <span class="text">лет<br>опыта</span>
+                </div>
+            </div>
+            <div class="about-content reveal-right">
+                <h2 class="section-title">Обо мне</h2>
+                <h3 class="about-name">Меня зовут Адам</h3>
+                <p class="about-text">
+                    Я сертифицированный специалист по аппаратному и ручному массажу с опытом работы в Москве более 10 лет.
+                </p>
+                <p class="about-text">
+                    Предлагаю различные виды массажа для совершенствования архитектуры вашего тела — ручные классика, лимфодренаж, антицеллюлитный, аппаратный LPG, криолиполиз. Интенсивность процедуры всегда настраиваем индивидуально под вас для достижения наилучшего результата и максимального комфорта.
+                </p>
+                <ul class="about-highlights">
+                    <li><i class="fas fa-check-circle"></i> Индивидуальный подход</li>
+                    <li><i class="fas fa-check-circle"></i> Профессиональное оборудование</li>
+                    <li><i class="fas fa-check-circle"></i> Заметный результат после первого сеанса</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section bg-darker">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title text-center">Услуги и цены</h2>
+                <p class="section-subtitle text-center">Выберите подходящий для вас вид массажа</p>
+            </div>
+            
+            <div class="special-offer reveal">
+                <div class="offer-content">
+                    <div class="offer-badge">Выгодно</div>
+                    <h3>Абонемент на LPG массаж</h3>
+                    <div class="offer-price">
+                        <span class="old-price">17 000 ₽</span>
+                        <span class="new-price">14 000 ₽</span>
+                    </div>
+                    <p>Курс из 10 процедур для максимального эффекта и коррекции фигуры.</p>
+                </div>
+                <a href="https://dikidi.net/1658470" target="_blank" class="btn btn-primary">Оформить абонемент</a>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service Item 1 -->
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-spa"></i></div>
+                    <h3 class="service-name">LPG массаж</h3>
+                    <p class="service-desc">Эффективная аппаратная коррекция фигуры, устранение целлюлита и повышение упругости кожи.</p>
+                    <div class="service-price">1700 ₽</div>
+                    <a href="https://dikidi.net/1658470" target="_blank" class="service-book">Записаться <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Service Item 2 -->
+                <div class="service-card reveal delay-1">
+                    <div class="service-icon"><i class="fas fa-leaf"></i></div>
+                    <h3 class="service-name">Антицеллюлитный массаж</h3>
+                    <p class="service-desc">Ручная техника для расщепления жировых отложений и выравнивания рельефа кожи.</p>
+                    <div class="service-price">1700 ₽</div>
+                    <a href="https://dikidi.net/1658470" target="_blank" class="service-book">Записаться <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Service Item 3 -->
+                <div class="service-card reveal delay-2">
+                    <div class="service-icon"><i class="fas fa-water"></i></div>
+                    <h3 class="service-name">Лимфодренажный массаж</h3>
+                    <p class="service-desc">Снятие отечности, улучшение метаболизма и выведение токсинов из организма.</p>
+                    <div class="service-price">1700 ₽</div>
+                    <a href="https://dikidi.net/1658470" target="_blank" class="service-book">Записаться <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Service Item 4 -->
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-hands"></i></div>
+                    <h3 class="service-name">Общий массаж</h3>
+                    <p class="service-desc">Снятие мышечного напряжения, улучшение кровообращения и глубокое расслабление.</p>
+                    <div class="service-price">1700 ₽</div>
+                    <a href="https://dikidi.net/1658470" target="_blank" class="service-book">Записаться <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Service Item 5 -->
+                <div class="service-card reveal delay-1">
+                    <div class="service-icon"><i class="fas fa-running"></i></div>
+                    <h3 class="service-name">Спортивный массаж</h3>
+                    <p class="service-desc">Восстановление после тренировок, повышение выносливости мышц и профилактика травм.</p>
+                    <div class="service-price">1700 ₽</div>
+                    <a href="https://dikidi.net/1658470" target="_blank" class="service-book">Записаться <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Service Item 6 -->
+                <div class="service-card reveal delay-2">
+                    <div class="service-icon"><i class="fas fa-snowflake"></i></div>
+                    <h3 class="service-name">Криолиполиз</h3>
+                    <p class="service-desc">Аппаратное удаление локальных жировых отложений с помощью контролируемого охлаждения.</p>
+                    <div class="service-price">1200 ₽</div>
+                    <a href="https://dikidi.net/1658470" target="_blank" class="service-book">Записаться <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <!-- Service Item 7 -->
+                <div class="service-card reveal">
+                    <div class="service-icon"><i class="fas fa-child"></i></div>
+                    <h3 class="service-name">Массаж спины</h3>
+                    <p class="service-desc">Снятие зажимов, боли и напряжения в области спины, шеи и поясницы.</p>
+                    <div class="service-price">1000 ₽</div>
+                    <a href="https://dikidi.net/1658470" target="_blank" class="service-book">Записаться <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title text-center">Отзывы клиентов</h2>
+                <p class="section-subtitle text-center">Что говорят о моей работе</p>
+            </div>
+            
+            <div class="reviews-container reveal">
+                <button class="slider-btn prev-btn" aria-label="Предыдущий отзыв"><i class="fas fa-chevron-left"></i></button>
+                <div class="reviews-slider-wrapper">
+                    <div class="reviews-track" id="reviews-track">
+                        <!-- Reviews will be injected by JavaScript -->
+                    </div>
+                </div>
+                <button class="slider-btn next-btn" aria-label="Следующий отзыв"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="slider-dots" id="slider-dots"></div>
+        </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section id="contacts" class="contacts section bg-darker">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title text-center">Контакты</h2>
+                <p class="section-subtitle text-center">Как меня найти и записаться</p>
+            </div>
+            
+            <div class="contacts-grid">
+                <div class="contact-info reveal-left">
+                    <div class="contact-item">
+                        <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-details">
+                            <h4>Адрес</h4>
+                            <p>Москва, ул. Миклухо-Маклая 18 к2<br>м. Беляево, ТЦ Беляево</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="icon-box"><i class="fas fa-clock"></i></div>
+                        <div class="contact-details">
+                            <h4>Время работы</h4>
+                            <p>Ежедневно<br>С 10:00 до 21:00</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="icon-box"><i class="fas fa-phone-alt"></i></div>
+                        <div class="contact-details">
+                            <h4>Телефон</h4>
+                            <p><a href="tel:+79099230122">+7 (909) 923-01-22</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <h4>Мессенджеры:</h4>
+                        <div class="social-links large">
+                            <a href="https://wa.me/79099230122" target="_blank" class="wa" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                            <a href="https://t.me/Massagist82" target="_blank" class="tg" title="Telegram"><i class="fab fa-telegram-plane"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-booking mt-4">
+                        <a href="https://dikidi.net/1658470" target="_blank" class="btn btn-primary btn-block">Записаться онлайн</a>
+                    </div>
+                </div>
+                
+                <div class="contact-map reveal-right">
+                    <!-- Yandex Map iframe -->
+                    <iframe src="https://yandex.ru/map-widget/v1/?ll=37.528359%2C55.642953&mode=search&ol=geo&ouri=ymapsbm1%3A%2F%2Fgeo%3Fdata%3DCgg1NjcxODE5NxJo0KDQvtGB0YHQuNGPLCDQnNC-0YHQutCy0LAsINGD0LvQuNGG0LAg0JzQuNC60LvRg9GF0L4t0JzQsNC60LvQsNGPLCAxONC6Miwg0KLRhiDQkdC10LvRj9C10LLQviIKDUmAFkIVH15fQg%2C%2C&z=16.48" width="100%" height="100%" frameborder="1" allowfullscreen="true" style="position:relative;"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-logo">
+                <a href="#home">MASSAGE<span>ROOM</span></a>
+            </div>
+            <div class="footer-copy">
+                &copy; <script>document.write(new Date().getFullYear())</script> Массажный кабинет Адама. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
